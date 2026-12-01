@@ -266,6 +266,30 @@ blockquote.key { border-left-color: var(--accent); background: #fffaf2; }
 
 .copy-link-msg { color: var(--moss); font-size: 0.9rem; }
 
+/* ===== Poster download ===== */
+.poster-box {
+  display: flex;
+  flex-wrap: wrap;                 /* the picture sits above the text on phones */
+  gap: 1.5rem;
+  align-items: flex-start;
+  background: var(--card);
+  border: 1px solid var(--stone);
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+.poster-box img {
+  flex: 0 0 auto;
+  width: 180px;
+  height: auto;
+  border: 1px solid var(--stone);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.poster-box > div { flex: 1 1 280px; }
+
+.poster-box p { margin: 0 0 0.75rem; }
+
 /* ===== Footer ===== */
 footer {
   text-align: center;
